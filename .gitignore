@@ -1,0 +1,30 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# macOS files
+.DS_Store
+
+# Generated backup data
+backup-data-server1/*
+backup-data-server2/*
+
+# Restored output files
+restored-files/*
+
+# Temporary test files
+test-files/*
