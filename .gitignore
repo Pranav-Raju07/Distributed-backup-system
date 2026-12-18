@@ -28,3 +28,7 @@ restored-files/*
 
 # Temporary test files
 test-files/*
+
+# Measurement reports and local demo storage
+metrics/
+local-backup-*/
